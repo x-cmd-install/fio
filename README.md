@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,440 · **Forks**: 1,446 · **Open issues**: 1,134 · **Contributors**: 341
+- **Stars**: 6,441 · **Forks**: 1,446 · **Open issues**: 1,134 · **Contributors**: 341
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 8 | 12 | 0 | 0 | 19 |
-| last60d | 2026-09-30 | 0 | 15 | 17 | 1 | 1 | 25 |
-| 90d | 2026-08-31 | 1 | 21 | 20 | 2 | 2 | 40 |
-| last180d | 2026-06-02 | 1 | 41 | 22 | 6 | 7 | 111 |
-| 360d | 2025-12-04 | 2 | 76 | 22 | 25 | 14 | 214 |
-| last720d | 2024-12-09 | 5 | 120 | 24 | 89 | 37 | 545 |
+| 30d | 2026-10-31 | 0 | 8 | 12 | 0 | 0 | 12 |
+| last60d | 2026-10-01 | 0 | 15 | 17 | 1 | 1 | 25 |
+| 90d | 2026-09-01 | 1 | 21 | 20 | 2 | 2 | 37 |
+| last180d | 2026-06-03 | 1 | 40 | 22 | 6 | 7 | 103 |
+| 360d | 2025-12-05 | 2 | 76 | 22 | 25 | 13 | 213 |
+| last720d | 2024-12-10 | 5 | 120 | 24 | 89 | 37 | 544 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for fio lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:00:12Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:09:24Z._
