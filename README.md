@@ -14,12 +14,12 @@ x install fio
 
 ## Code insight
 
-Total: **112,046** lines of code across **429** files in the top 5 languages.
+Total: **112,221** lines of code across **429** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 75,417 | 7,796 | 14,617 | 191 |
-| Python | 13,214 | 1,441 | 1,975 | 35 |
+| C | 75,421 | 7,804 | 14,617 | 191 |
+| Python | 13,385 | 1,459 | 1,980 | 35 |
 | CHeader | 10,944 | 2,049 | 2,427 | 187 |
 | ReStructuredText | 4,610 | 0 | 1,737 | 5 |
 | Sh | 3,675 | 665 | 348 | 11 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `fio-3.43` (2026-09-23)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-10
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 6,452 · **Forks**: 1,449 · **Open issues**: 1,136 · **Contributors**: 342
+- **Stars**: 6,452 · **Forks**: 1,451 · **Open issues**: 1,136 · **Contributors**: 342
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 679 · **Open PRs**: 40 · **Closed issues**: 925 · **Open issues**: 211 · **Commits**: 9047
+- **Releases**: 13 · **Merged PRs**: 680 · **Open PRs**: 39 · **Closed issues**: 925 · **Open issues**: 211 · **Commits**: 9054
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 6 | 13 | 0 | 2 | 22 |
-| last60d | 2026-10-10 | 0 | 20 | 17 | 0 | 3 | 37 |
-| 90d | 2026-09-10 | 1 | 25 | 19 | 1 | 4 | 45 |
-| last180d | 2026-06-12 | 1 | 41 | 23 | 6 | 9 | 103 |
-| 360d | 2025-12-14 | 2 | 79 | 23 | 25 | 15 | 224 |
-| last720d | 2024-12-19 | 5 | 124 | 25 | 89 | 39 | 560 |
+| 30d | 2026-11-10 | 0 | 6 | 13 | 0 | 2 | 27 |
+| last60d | 2026-10-11 | 0 | 21 | 16 | 0 | 3 | 43 |
+| 90d | 2026-09-11 | 1 | 26 | 18 | 1 | 4 | 51 |
+| last180d | 2026-06-13 | 1 | 41 | 22 | 6 | 9 | 109 |
+| 360d | 2025-12-15 | 2 | 80 | 22 | 25 | 15 | 230 |
+| last720d | 2024-12-20 | 5 | 125 | 24 | 89 | 39 | 567 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for fio lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T13:16:54Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:41:44Z._
