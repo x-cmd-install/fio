@@ -14,11 +14,11 @@ x install fio
 
 ## Code insight
 
-Total: **112,221** lines of code across **429** files in the top 5 languages.
+Total: **112,227** lines of code across **429** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 75,421 | 7,804 | 14,617 | 191 |
+| C | 75,427 | 7,803 | 14,617 | 191 |
 | Python | 13,385 | 1,459 | 1,980 | 35 |
 | CHeader | 10,944 | 2,049 | 2,427 | 187 |
 | ReStructuredText | 4,610 | 0 | 1,737 | 5 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `fio-3.43` (2026-09-23)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-17
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 6,453 · **Forks**: 1,454 · **Open issues**: 1,137 · **Contributors**: 342
+- **Stars**: 6,453 · **Forks**: 1,454 · **Open issues**: 1,137 · **Contributors**: 343
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 680 · **Open PRs**: 51 · **Closed issues**: 925 · **Open issues**: 212 · **Commits**: 9054
+- **Releases**: 13 · **Merged PRs**: 681 · **Open PRs**: 42 · **Closed issues**: 925 · **Open issues**: 212 · **Commits**: 9056
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 4 | 20 | 0 | 3 | 21 |
-| last60d | 2026-10-18 | 0 | 20 | 25 | 0 | 4 | 42 |
-| 90d | 2026-09-18 | 1 | 25 | 30 | 1 | 4 | 49 |
-| last180d | 2026-06-20 | 1 | 40 | 34 | 5 | 10 | 107 |
-| 360d | 2025-12-22 | 2 | 79 | 34 | 25 | 15 | 222 |
-| last720d | 2024-12-27 | 5 | 125 | 36 | 88 | 40 | 567 |
+| 30d | 2026-11-18 | 0 | 5 | 10 | 0 | 3 | 22 |
+| last60d | 2026-10-19 | 0 | 21 | 16 | 0 | 4 | 43 |
+| 90d | 2026-09-19 | 1 | 25 | 21 | 1 | 4 | 50 |
+| last180d | 2026-06-21 | 1 | 41 | 25 | 5 | 10 | 108 |
+| 360d | 2025-12-23 | 2 | 80 | 25 | 25 | 15 | 223 |
+| last720d | 2024-12-28 | 5 | 126 | 27 | 88 | 40 | 569 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for fio lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T11:01:38Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:01:00Z._
